@@ -1,0 +1,123 @@
+.list-group-item {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+.list-group-item:hover {
+    background-color: var(--card-bg-hover);
+}
+
+.list-group-item span {
+    line-height: 35px;
+    font-size: 20px;
+    cursor: pointer;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.list-group-item-label-input {
+    flex: 1;
+    min-width: 0;
+    line-height: 35px;
+    font-size: 20px;
+    border: 1px solid var(--accent-color);
+    border-radius: 4px;
+    background: var(--input-bg);
+    color: var(--text-color);
+    padding: 0 8px;
+    outline: none;
+}
+
+.list-group-item input.list-group-item-input {
+    line-height: 35px;
+    font-size: 20px;
+    text-align: center;
+    border: 0;
+    background: transparent;
+    color: var(--text-color);
+    width: 120px;
+    flex-shrink: 0;
+}
+
+.list-group-item input.list-group-item-input:focus {
+    border: 1px solid var(--accent-color);
+    border-radius: 4px;
+    outline: none;
+}
+
+.list-group-item button {
+    width: 35px;
+    height: 35px;
+    margin: 3px;
+    font-size: 17px;
+    border: none;
+    cursor: pointer;
+    background: transparent;
+    transition: transform 0.2s;
+}
+
+.list-group-item button:hover {
+    transform: scale(1.2);
+}
+
+.list-group-item .btn-cookie {
+    color: var(--accent-color);
+}
+
+.list-group-item .btn-trash {
+    color: var(--danger-color);
+}
+
+.list-group-item .fa-star {
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    line-height: 35px;
+    font-size: 16px;
+    color: #FFD700;
+    transition: 0.3s all;
+    transform: translateX(30px);
+    opacity: 0;
+}
+
+.list-group-item.like .fa-star {
+    opacity: 1;
+    transform: translateX(0px);
+}
+
+.list-group-item.increase .list-group-item-label,
+.list-group-item.increase .list-group-item-input {
+    color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+    .list-group-item {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px 15px;
+    }
+
+    .list-group-item span {
+        font-size: 16px;
+        min-width: 100%;
+        order: 1;
+    }
+
+    .list-group-item input.list-group-item-input {
+        font-size: 16px;
+        width: 80px;
+        order: 2;
+    }
+
+    .list-group-item .d-flex {
+        order: 3;
+    }
+}
