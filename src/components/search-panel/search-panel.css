@@ -1,0 +1,25 @@
+.search-panel {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    color: var(--text-color);
+}
+
+.search-input {
+    background: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-color);
+}
+
+.search-input:focus {
+    background: var(--input-bg);
+    color: var(--text-color);
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(224, 159, 62, 0.2);
+}
+
+.search-input::placeholder {
+    color: var(--text-muted);
+}

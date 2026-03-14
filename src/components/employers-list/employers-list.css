@@ -1,0 +1,57 @@
+.app-list {
+    margin-top: 30px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    color: var(--text-color);
+    overflow: hidden;
+}
+
+.app-list-empty {
+    margin-top: 30px;
+    padding: 50px 25px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.app-list-empty i {
+    font-size: 48px;
+    margin-bottom: 15px;
+    opacity: 0.4;
+}
+
+.app-list-empty p {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--text-color);
+}
+
+.app-list-empty span {
+    font-size: 14px;
+}
+
+.item-enter {
+    opacity: 0;
+    transform: translateX(-30px);
+}
+
+.item-enter-active {
+    opacity: 1;
+    transform: translateX(0);
+    transition: all 300ms ease;
+}
+
+.item-exit {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.item-exit-active {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: all 300ms ease;
+}

@@ -1,0 +1,62 @@
+.app-add-form {
+  margin-top: 30px;
+  padding: 25px;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  color: var(--text-color);
+}
+
+.app-add-form h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.add-form-row {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.form-field {
+  flex: 1;
+  min-width: 0;
+}
+
+.field-error {
+  color: #e5383b;
+  font-size: 12px;
+  margin-top: 4px;
+  padding-left: 2px;
+}
+
+.add-form .form-control.is-invalid {
+  border-color: #e5383b;
+  box-shadow: 0 0 0 2px rgba(229, 56, 59, 0.15);
+}
+
+.add-submit-btn {
+  height: 38px;
+  flex-shrink: 0;
+  align-self: flex-start;
+  border: 2px solid var(--accent-color);
+  color: var(--accent-color);
+  font-weight: 600;
+  transition: all 0.2s;
+
+  &:hover {
+    background: var(--accent-color);
+    color: #fff;
+  }
+}
+
+@media (max-width: 768px) {
+  .add-form-row {
+    flex-direction: column;
+  }
+
+  .add-form .btn {
+    width: 100%;
+  }
+}
